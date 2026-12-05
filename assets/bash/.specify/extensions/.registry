@@ -17,12 +17,12 @@
         ]
       },
       "registered_skills": [],
-      "installed_at": "2026-12-03T06:02:38.559374+00:00"
+      "installed_at": "2026-12-05T15:03:30.831892+00:00"
     },
     "assess": {
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "local",
-      "manifest_hash": "sha256:c446e95c0cfc9482eb794fa90d428c5da3257162515db2cebd9ae3ec534d1919",
+      "manifest_hash": "sha256:befbb949a0d930de49512dfc0319adb10be6573360dec1d6144dffb95b968231",
       "enabled": true,
       "priority": 10,
       "registered_commands": {
@@ -35,7 +35,7 @@
         ]
       },
       "registered_skills": [],
-      "installed_at": "2026-12-03T06:02:38.585289+00:00"
+      "installed_at": "2026-12-05T15:03:30.859777+00:00"
     }
   }
 }
